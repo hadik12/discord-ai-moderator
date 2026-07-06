@@ -20,7 +20,10 @@ manual moderation can't keep up with a busy server, and keyword filters are both
 ## result
 
 verified live end to end in a real discord server, blatant spam and abuse got auto-removed with a dm, and a borderline insult ("you're kinda dumb lol", confidence 0.70) got routed to a human with buttons instead of an auto-punish, which is the whole safeguard
+<img width="1469" height="875" alt="screen1" src="https://github.com/user-attachments/assets/5b10db6f-ad74-415d-91e6-3c30d6f4fb86" />
+<img width="1058" height="516" alt="screen2" src="https://github.com/user-attachments/assets/9a1645b9-4230-4701-b129-7ca74755e033" />
 
+  
 ## setup
 
 1. make a bot at the discord developer portal and enable the message content intent
